@@ -53,4 +53,4 @@ Top country outside the UK: **Netherlands** (285K)
 Download a `.pbix` file and open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
 
 ## 📬 Connect
-· [Email](mailto:abisinan.cp@gmail.com)
+· [Email](mailto:abisinan.cp@gmail.com)   · [LinkedIn](https://www.linkedin.com/in/abisinan-cp)
